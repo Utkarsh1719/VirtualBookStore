@@ -1,13 +1,13 @@
-package com.myBookStoreProject.rugwedBookstore;
+package com.myBookStoreProject.utkarshBookstore;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class RugwedBookstoreApplication {
+public class UtkarshBookstoreApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(RugwedBookstoreApplication.class, args);
+		SpringApplication.run(UtkarshBookstoreApplication.class, args);
 	}
 
 }
